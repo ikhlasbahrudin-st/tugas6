@@ -1,0 +1,36 @@
+name: tugas6
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/produk1.jpeg
+    - assets/produk2.jpeg
+    - assets/produk3.jpeg
+    - assets/produk4.jpeg
+    - assets/produk5.jpeg
+    - assets/produk6.jpeg
+    - assets/produk7.jpeg
+    - assets/produk8.jpeg
+    - assets/produk9.jpeg
+    - assets/produk10.jpeg
